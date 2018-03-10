@@ -1,0 +1,8 @@
+Welcome to the cnlabSpeedTestLinux Wiki!
+
+ * Introduction
+    * About
+    * Why
+    * Disclaimer
+ * FAQ
+    * Troubleshooting
