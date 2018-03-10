@@ -5,4 +5,4 @@ Welcome to the cnlabSpeedTestLinux Wiki!
     * [Why](../wiki/Introduction#Why)
     * [Disclaimer/License](../wiki/Introduction#Disclaimer+License)
  * [FAQ](../wiki/FAQ)
-    * [Troubleshooting](../wiki/FAQ#Troubleshooting)
+    * [Troubleshooting](../wiki/FAQ#troubleshooting)
